@@ -58,9 +58,9 @@ Top Languages
 ---
 
 ## 🤝 Let's Connect
-- 💼 LinkedIn: (Add your LinkedIn link)
-- 🌐 Portfolio: (Add your portfolio link)
-- 📧 Email: (Add your email)
+- 💼 LinkedIn: ( https://www.linkedin.com/in/tanmay-bodakhe-8ab67a1a7 )
+- 🌐 Portfolio: ( https://tanmayb.vercel.app/ )
+- 📧 Email: tanmaybodakhe@gmail.com
 
 ---
 
